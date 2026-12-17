@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.encounters",
-  "displayName": "Deucarian Encounters",
+  "displayName": "KernKit Encounters",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
